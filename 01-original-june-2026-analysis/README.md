@@ -1,0 +1,3 @@
+# Original June 2026 study
+
+The archived script and focused CSVs are copies of the original repository files. The original paths remain intact. Two parameter pairs, seven shifts and m=0,1,2 give 42 configurations with 2,000 attempted runs each. Non-signalling or failed replications were removed; the diagnostic measures refer to retained runs. The source computes upper-tail reference probabilities. The archived variance code has a t=1 descending-sequence issue and substitutes variance 1 after the convergence cutoff (500). These historical results must not be attributed to a subsequently corrected implementation. Other result files with different designs remain at their original paths.
